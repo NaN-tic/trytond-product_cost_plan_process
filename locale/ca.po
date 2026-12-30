@@ -41,3 +41,7 @@ msgstr "Cancel·la"
 msgctxt "wizard_button:product.cost.plan.create_process,start,process:"
 msgid "Ok"
 msgstr "D'acord"
+
+msgctxt "model:product.cost.plan.create_process.start,string:"
+msgid "Product Cost Plan Create Process Start"
+msgstr "Inici de la creació del procés"
